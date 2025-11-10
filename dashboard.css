@@ -1,0 +1,195 @@
+/* ============================ */
+/* RESET & BASE STYLES          */
+/* ============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f2f5f9;
+  color: #1e1e2f;
+  overflow-x: hidden;
+}
+
+/* ============================ */
+/* SIDEBAR                      */
+/* ============================ */
+.sidebar {
+  background: linear-gradient(180deg, #2c5364, #203a43, #0f2027);
+  min-height: 100vh;
+  padding-top: 1.5rem;
+}
+
+.sidebar .nav-link {
+  color: #e0e0e0;
+  font-weight: 500;
+  padding: 0.8rem 1.5rem;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  background-color: #00ffb8;
+  color: #1e1e2f;
+  border-radius: 10px 0 0 10px;
+}
+
+/* ============================ */
+/* MAIN CONTENT                 */
+/* ============================ */
+main {
+  padding: 2rem;
+  background-color: #f7f9fc;
+  min-height: 100vh;
+  overflow: visible !important; /* fix for dropdown clipping */
+}
+
+/* ============================ */
+/* DASHBOARD CARDS               */
+/* ============================ */
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-size: 2rem;
+  color: #1e1e2f;
+}
+
+.card-subtitle {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+/* ============================ */
+/* PROGRESS BARS                 */
+/* ============================ */
+.progress-container {
+  margin-top: 10px;
+}
+
+.progress-label {
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+.custom-progress-bar .progress {
+  height: 20px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.custom-progress-bar .progress-bar {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 1s ease-in-out;
+}
+
+/* ============================ */
+/* CALORIES / PROTEIN ANIMATED CARD BORDER */
+/* ============================ */
+.card-animated-bg {
+  background: linear-gradient(135deg, #00ffb8, #007bff, #00ffb8);
+  background-size: 300% 300%;
+  animation: animatedCardBg 6s ease infinite;
+  border-radius: 15px;
+  padding: 2px;
+  box-shadow: 0 0 15px rgba(0, 255, 184, 0.25);
+}
+
+.card-animated-bg .card-body {
+  background-color: white;
+  border-radius: 13px;
+  padding: 1rem;
+}
+
+@keyframes animatedCardBg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ============================ */
+/* TABLE                         */
+/* ============================ */
+.table thead {
+  background-color: #00ffb8;
+  color: #000;
+  font-weight: 600;
+}
+
+.table tbody tr:hover {
+  background-color: #e6fff5;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+  font-size: 0.95rem;
+}
+
+/* ============================ */
+/* BUTTONS                       */
+/* ============================ */
+.btn-outline-primary {
+  color: #00b894;
+  border-color: #00b894;
+}
+
+.btn-outline-primary:hover {
+  background-color: #00b894;
+  color: #fff;
+}
+
+.btn-outline-danger:hover {
+  background-color: #d63031;
+  color: white;
+}
+
+/* ============================ */
+/* RESPONSIVE                    */
+/* ============================ */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  main {
+    padding: 1rem;
+  }
+}
+
+/* ============================ */
+/* NAVBAR / DROPDOWN FIXES       */
+/* ============================ */
+/* Ensure dropdowns appear above everything */
+.navbar {
+  position: relative !important;
+  z-index: 1050 !important;
+  overflow: visible !important;
+}
+
+.navbar .dropdown-menu {
+  position: absolute !important;
+  z-index: 1055 !important;
+  overflow: visible !important;
+}
+
+/* Prevent parent overflow from clipping dropdowns */
+.wrapper,
+main,
+.sidebar {
+  overflow: visible !important;
+}

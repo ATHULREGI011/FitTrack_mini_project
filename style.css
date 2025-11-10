@@ -1,0 +1,132 @@
+/* ===== General Body Style ===== */
+body {
+    background-color: #f8f9fa;
+    color: #212529;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+    min-height: 100vh;
+    background-color: #212529;
+}
+
+.sidebar .nav-link {
+    color: #adb5bd;
+    transition: 0.3s;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+    background-color: #343a40;
+    color: #fff;
+}
+
+/* ===== Profile Picture ===== */
+.profile-pic {
+    object-fit: cover;
+    border: 2px solid #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Search Wrapper ===== */
+.search-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 4px;
+    padding: 4px 8px;
+    flex-grow: 1;
+    max-width: 100%;
+}
+
+/* Search Icon */
+.search-wrapper i.bi-search {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6c757d;
+    font-size: 1rem;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Input Field */
+.search-wrapper input[type="text"],
+.search-input {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #ced4da;
+    padding-left: 35px;
+    height: 38px;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    width: 100%;
+    box-shadow: none;
+}
+
+/* Placeholder Text */
+.search-wrapper input::placeholder,
+.search-input::placeholder {
+    color: #888;
+    opacity: 1;
+}
+
+/* ===== Search Recommendations Dropdown ===== */
+#featureList {
+    position: absolute;
+    top: 100%;
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #ccc;
+    border-top: none;
+    border-radius: 0 0 4px 4px;
+    margin-top: 2px;
+    max-height: 250px;
+    overflow-y: auto;
+    z-index: 1000;
+    width: 100%;
+}
+
+#featureList li {
+    padding: 10px 15px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border-bottom: 1px solid #f1f1f1;
+    transition: background-color 0.2s;
+}
+
+#featureList li:hover {
+    background-color: #f8f9fa;
+}
+
+/* ===== Cards & Tables ===== */
+.card {
+    border-radius: 0.5rem;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
+
+/* ===== Responsive Sidebar Tweak ===== */
+@media (max-width: 768px) {
+    .sidebar-heading {
+        display: none;
+    }
+
+    .sidebar .nav-link {
+        font-size: 0.875rem;
+    }
+
+    .search-wrapper {
+        max-width: 100%;
+    }
+}

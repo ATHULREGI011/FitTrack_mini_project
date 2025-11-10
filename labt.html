@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alert Handling Lab</title>
+    <script type="text/javascript">
+        function showSimpleAlert() {
+            alert("This is a simple alert message!");
+        }
+
+        function showConfirmationAlert() {
+            let response = confirm("Do you want to continue?");
+            if (response) {
+                document.getElementById("confirmResult").innerText = "User clicked OK";
+            } else {
+                document.getElementById("confirmResult").innerText = "User clicked Cancel";
+            }
+        }
+
+        function showPromptAlert() {
+            let name = prompt("Please enter your name:");
+            if (name != null && name.trim() !== "") {
+                document.getElementById("promptResult").innerText = "Hello, " + name + "!";
+            } else {
+                document.getElementById("promptResult").innerText = "Prompt cancelled.";
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>Selenium Alert Handling Lab</h2>
+
+    <button onclick="showSimpleAlert()">Simple Alert</button><br><br>
+
+    <button onclick="showConfirmationAlert()">Confirmation Alert</button>
+    <p id="confirmResult"></p><br>
+
+    <button onclick="showPromptAlert()">Prompt Alert</button>
+    <p id="promptResult"></p>
+</body>
+</html>

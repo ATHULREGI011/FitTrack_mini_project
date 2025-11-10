@@ -1,0 +1,23 @@
+.navbar.bg-purple {
+    background-color: #820900 !important;
+}
+
+#sidebarMenu {
+    background-color: #660700 !important;
+}
+
+.nav-link {
+    color: #fff !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: #912e2b !important;
+    color: #fff !important;
+    font-weight: bold;
+}
+#sidebarMenu {
+    min-height: 100vh;
+    position: fixed;
+}
+

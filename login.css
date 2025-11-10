@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Particle.js Background */
+#tsparticles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* Auth Box (for both login & register) */
+.login-box {
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(10px);
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    z-index: 1;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Title Glow Effect */
+.glow-title {
+    font-size: 28px;
+    color: #ff5722;
+    text-shadow: 0 0 10px #00f2ff, 0 0 20px #00f2ff;
+    margin-bottom: 10px;
+}
+
+/* Subtitle Text */
+.login-box p {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* Input Field Style */
+.login-box input {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    margin: 10px 0;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+}
+
+.login-box input::placeholder {
+    color: #aaa;
+}
+
+/* Submit Button */
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #ff5722;
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.login-box button:hover {
+    background: #e64a19;
+}
+
+/* Links */
+.login-box a {
+    color: #00f2ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-box a:hover {
+    text-decoration: underline;
+}
+
+/* Error Display */
+.error {
+    color: #ff4c4c;
+    margin-bottom: 10px;
+}
+
+/* Animation Keyframes */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
